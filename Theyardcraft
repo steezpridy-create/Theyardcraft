@@ -1,0 +1,215 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Yard Craft | Yard Cleaning Services</title>
+  <style>
+    :root {
+      --green: #2e7d32;
+      --light-green: #66bb6a;
+      --dark: #1b1b1b;
+      --light: #f9f9f9;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    nav {
+      background: var(--green);
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: var(--light-green);
+    }
+    header {
+      background: url('hero-banner.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .cta-btn {
+      background: var(--light-green);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .cta-btn:hover {
+      background: white;
+      color: var(--green);
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: var(--green);
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      padding: 8px 0;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin: auto;
+    }
+    form input, form textarea, form button {
+      margin-bottom: 15px;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    form button {
+      background: var(--green);
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    form button:hover {
+      background: var(--light-green);
+    }
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-wrap: wrap; }
+      nav a { margin: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home">
+    <h1>The Yard Craft</h1>
+    <p>The best yard cleaning service in SA</p>
+    <a href="#contact" class="cta-btn">Get a Free Quote</a>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At The Yard Craft, we bring life back to outdoor spaces with reliable, eco-friendly yard cleaning. Our mission is simple: keep your yard spotless, hassle-free, and ready to enjoy.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>✅ Lawn & Garden Cleanup</li>
+      <li>✅ Seasonal Cleanups (Spring/Fall)</li>
+      <li>✅ Debris & Waste Removal</li>
+      <li>✅ Gutter Cleaning</li>
+      <li>✅ Custom Requests (pet waste, hedge trimming, etc.)</li>
+    </ul>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Before & After</h2>
+    <p>[Insert transformation photos here]</p>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <h2>Pricing / Quote</h2>
+    <p>Choose a package or request a custom quote today.</p>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>Customer Reviews</h2>
+    <p>"The Yard Craft transformed my messy garden into a beautiful space. Highly recommend!" – Happy Client</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>FAQ</h2>
+    <p><strong>Q:</strong> Do you bring your own equipment?<br>
+    <strong>A:</strong> Yes, we bring all necessary tools and remove debris after cleanup.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 <a href="tel:+27 81 727 3111">+27 XX XXX XXXX</a></p>
+    <p>📧 info@theyardcraft.co.za</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 The Yard Craft | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
+
+
+?
+
